@@ -1,0 +1,42 @@
+#include "@RESOURCE_ROOT@/src/resource.h"
+#include <winver.h>
+
+1 24 "app.manifest"
+
+IDI_POMODOMER ICON "@RESOURCE_ROOT@/assets/pomodomer.ico"
+IDI_SHORT_BREAK ICON "@RESOURCE_ROOT@/assets/short-break.ico"
+IDI_LONG_BREAK ICON "@RESOURCE_ROOT@/assets/long-break.ico"
+IDI_FOCUS_READY ICON "@RESOURCE_ROOT@/assets/focus-ready.ico"
+IDI_SHORT_BREAK_READY ICON "@RESOURCE_ROOT@/assets/short-break-ready.ico"
+IDI_LONG_BREAK_READY ICON "@RESOURCE_ROOT@/assets/long-break-ready.ico"
+IDI_FOCUS_PAUSED ICON "@RESOURCE_ROOT@/assets/focus-paused.ico"
+IDI_SHORT_BREAK_PAUSED ICON "@RESOURCE_ROOT@/assets/short-break-paused.ico"
+IDI_LONG_BREAK_PAUSED ICON "@RESOURCE_ROOT@/assets/long-break-paused.ico"
+
+LANGUAGE 0x09, 0x01
+1 VERSIONINFO
+ FILEVERSION @WINDOWS_VERSION@
+ PRODUCTVERSION @WINDOWS_VERSION@
+ FILEFLAGSMASK VS_FFI_FILEFLAGSMASK
+ FILEFLAGS 0
+ FILEOS VOS_NT_WINDOWS32
+ FILETYPE VFT_APP
+ FILESUBTYPE 0
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Pomodomer desktop timer"
+            VALUE "FileVersion", "@PROJECT_VERSION@"
+            VALUE "InternalName", "Pomodomer"
+            VALUE "OriginalFilename", "pomodomer.exe"
+            VALUE "ProductName", "Pomodomer"
+            VALUE "ProductVersion", "@PROJECT_VERSION@"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END
