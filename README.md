@@ -6,7 +6,7 @@ Pomodomer is a desktop timer for Windows. By default, you focus for 25 minutes, 
 
 ## Download
 
-Open **Releases** on the project's GitHub page, download the Windows x64 executable, and double-click it to start. English is the default on first launch. You can change the language in the window header.
+Download the Windows x64 executable from [Releases](https://github.com/kaaleksandr/pomodomer/releases/latest) and double-click it to start. You can also download the ZIP and extract `pomodomer.exe`. Each release includes `SHA256SUMS.txt` with the SHA-256 digest of both downloads. English is the default on first launch. You can change the language in the window header.
 
 ## Build and run
 
@@ -46,4 +46,4 @@ git tag -a $tag -m "Pomodomer $version"
 git push origin $tag
 ```
 
-After the build and tests pass, the workflow publishes a GitHub Release with `pomodomer-<version>-windows-x64.exe` attached.
+After the build and tests pass, the workflow attaches `pomodomer-<version>-windows-x64.exe`, `pomodomer-<version>-windows-x64.zip` and `SHA256SUMS.txt` to the GitHub Release. To publish an existing tag, open **Actions → Publish Windows release → Run workflow** on the default branch and enter the tag. The workflow builds and tests that tagged revision.
