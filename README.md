@@ -2,6 +2,10 @@
 
 Pomodomer is a desktop timer for Windows. By default, you focus for 25 minutes, then take a 5-minute break. Every fourth completed focus interval earns a longer, 15-minute break.
 
+## License
+
+Pomodomer is licensed under the [Apache License 2.0](LICENSE).
+
 ![Pomodomer counting down a focus interval, pausing, and switching to a short break](docs/demo.gif)
 
 ## Download
